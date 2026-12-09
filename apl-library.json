@@ -1,20 +1,20 @@
 {
-  "name": "kaggle",
-  "package": "kaggle",
-  "version": "1.0.0",
-  "title": "مكتبة kaggle — مكتبة kaggle للغة APL للغة APL",
-  "description": "مكتبة kaggle للغة APL. كلمات عربية للغة APL تلف حزمة kaggle.",
-  "entry": "kaggle_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kaggle"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kaggle"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kaggle"
+ "name": "kaggle",
+ "package": "kaggle",
+ "version": "1.0.0",
+ "title": "مكتبة kaggle للغة APL",
+ "description": "مكتبة kaggle للغة APL. كلمات عربية للغة APL تلف حزمة kaggle.",
+ "entry": "kaggle_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kaggle"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kaggle"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kaggle"
 }
